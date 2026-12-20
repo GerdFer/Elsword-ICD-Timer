@@ -1,0 +1,37 @@
+{
+  "ElswordTitle": "[DX11][x64] Elsword",
+  "BuffLocationX": 8.863920099875156,
+  "BuffLocationY": 19.098712446351932,
+  "BuffOrientation": "Vertical",
+  "BuffIconSize": 28,
+  "ShowOutsideGame": false,
+  "ToggleOverlayKey": "NumPad0",
+  "SpecialActiveSkillKeys": [
+    "W",
+    "E",
+    "R",
+    "T",
+    "A",
+    "S",
+    "D",
+    "C",
+    "F"
+  ],
+  "AwakeningKeys": [
+    "LControlKey",
+    "D6"
+  ],
+  "TitleSwapKey": "B",
+  "NightParadeArrowKey": "Right",
+  "TheSettingSunArrowKey": "Up",
+  "OtherTitleArrowKeys": [
+    "Down",
+    "Left"
+  ],
+  "ResetTranscendenceKey": "NumPad7",
+  "RaidPatternKey": "NumPad9",
+  "RaidPatternDurationSeconds": 180,
+  "TranscendenceToggleKey": "NumPad8",
+  "LongPressMs": 500,
+  "SwapSyncWindowMs": 300
+}
