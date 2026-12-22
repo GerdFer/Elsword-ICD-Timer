@@ -18,7 +18,7 @@ The overlay sits cleanly right beneath Elsword's native buff bar in either verti
 - **Updated Timers:**
   - Replaced **Freed Shadow** with a manual **Raid Pattern** countdown timer (default `180 s` Owen's 150x Sword Fall For Example, configurable).
   - Updated **Night Parade** to behave as a true ICD (only the first Special Active starts it; subsequent skills and title swaps do not reset or stop it).
-  - Updated **The Setting Sun** duration to `60 s` with simultaneous title-swap tolerance (`SwapSyncWindowMs`).
+  - Updated **The Setting Sun** (`30 s`) with simultaneous title-swap tolerance (`SwapSyncWindowMs`).
   - Updated **Transcendence** to start in a `WAITING` state until the first awakening, with quick-press recalibration, long-press reset, and pause/resume support.
 - **Frameless Game-Style Overlay:** Removed solid background boxes in favor of crisp 40×40 icons (including dedicated cooldown icons for Night Parade and The Setting Sun), corner countdown text with black outlines, resizable icons (`16–96 px`), and Horizontal/Vertical layouts.
 - **Visibility & Reliability:** Added **Show Outside Game Window** (for screenshots/OBS recording), session-only **Hide Overlay** toggle, automatic migration of legacy `config.json` files, `epsilon.log` diagnostics, and a `publish.bat` release script.
@@ -31,7 +31,7 @@ The overlay has no background—just the game-style icon for each timer, with th
 | --- | --- | --- | --- |
 | **Raid Pattern** | `180 s` (configurable) | Manual single countdown. `RaidPatternKey` starts it; pressing it again restarts it. No auto-repeat. | Dimmed = idle, full colour = counting |
 | **Night Parade ICD** | `25 s` | The first Special Active skill under Night Parade starts the ICD. Later skills do not reset it, and title swaps do not stop it. | Normal = READY, red = on cooldown |
-| **The Setting Sun** | `60 s` | Awakening under the title (re)starts it, including an awakening pressed almost simultaneously with the title swap. | Normal = READY, red = running |
+| **The Setting Sun** | `30 s` | Awakening under the title starts it, including an awakening pressed almost simultaneously with the title swap. | Cyan starburst = READY, red icon = running |
 | **Transcendence** | `20 s` (auto-repeat) | Starts dimmed (`WAITING`) until the first awakening. Subsequent awakenings are ignored. | Dimmed = waiting, full colour = running, grayscale = paused |
 
 ### Special Controls
