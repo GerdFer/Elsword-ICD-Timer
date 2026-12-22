@@ -25,7 +25,7 @@ namespace Epsilon.Alpha.Elsword.Buff
             this.NightParade = new TimerBuff(TimerStatus.Ready) { Icon = nightParadeIcon, ReadyIcon = nightParadeIcon, RunningIcon = LoadIcon("NightParadeCD", () => Resources.NightParadeCD), MaxCounter = 25, Warn = 5 };
 
             Image? theSettingSunIcon = LoadIcon("TheSettingSun", () => Resources.TheSettingSun);
-            this.TheSettingSun = new TimerBuff(TimerStatus.Ready) { Icon = theSettingSunIcon, ReadyIcon = theSettingSunIcon, RunningIcon = LoadIcon("TheSettingSunCD", () => Resources.TheSettingSunCD), MaxCounter = 60, Warn = 5 };
+            this.TheSettingSun = new TimerBuff(TimerStatus.Ready) { Icon = theSettingSunIcon, ReadyIcon = theSettingSunIcon, RunningIcon = LoadIcon("TheSettingSunCD", () => Resources.TheSettingSunCD), MaxCounter = 30, Warn = 5 };
 
             // Dimmed while WAITING, full colour while running, grayscale while manually disabled.
             this.Transcendence = new TimerBuff(TimerStatus.Waiting, autoRepeat: true) { Icon = LoadIcon("Transcendence", () => Resources.Transcendence), MaxCounter = 20, Warn = 5 };
